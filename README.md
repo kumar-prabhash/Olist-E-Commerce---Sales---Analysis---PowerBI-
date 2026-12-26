@@ -59,15 +59,15 @@ The objective of this project is to transform raw E-Commerce data into meaningfu
 
 ## Key Insights
 
-![E-commerce Insights](insights.png)
+![E-commerce Insights](Screenshot (37).png)
 
 ## Recommendations
 
-![E-commerce Recommendations](recommendations.png)
+![E-commerce Recommendations](Screenshot (38).png)
 
 ## Conclusion
 
-![E-commerce Conclusion](conclusion.png)
+![E-commerce Conclusion](Screenshot (39).png)
 
 Project Files
 
