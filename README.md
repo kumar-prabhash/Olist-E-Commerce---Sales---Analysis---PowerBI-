@@ -6,22 +6,24 @@ Project Overview
 
 This project focuses on analyzing E-Commerce sales data using Microsoft Power BI. An interactive dashboard was developed to understand sales performance, customer behavior, product performance, and payment trends.
 
-Key Performance Indicators (KPIs)
+## Key Insights
 
-- Total Sales: 13.59M
-- Total Products: 73
-- Total Orders: 99K
-- Total Sellers: 3K
-- Unique Customers: 96K
+- Total Sales reached 13.59M.
+- The dashboard tracks 73 products.
+- Total Orders reached 99K.
+- Monthly sales trends help identify high and low-performing periods.
+- Product and customer analysis provides useful business insights.
+- Payment method analysis helps understand customer purchasing preferences.
 
-Dashboard Features
+## Dashboard Features
 
-- Top 10 Products by Total Sales
-- Sales Analysis by Top 5 Cities
-- Payment Value by Payment Method
-- Monthly Order Trends
-- Year and Month Filters
-- Interactive Power BI Visualizations
+- Sales Performance Analysis
+- Monthly Sales Trends
+- Product Performance Analysis
+- Customer Insights
+- Payment Method Analysis
+- Total Sales and Order Tracking
+- Interactive Charts and Filters
 
 Tools & Technologies
 
@@ -29,18 +31,43 @@ Tools & Technologies
 - DAX
 - Data Analysis
 - Data Visualization
+- Microsoft Excel
 
-Key Insights
+## Recommendations
 
-- Identified the top-performing products.
-- Analyzed sales contribution across cities.
-- Compared payment methods.
-- Studied monthly order trends.
-- Analyzed customer and seller distribution.
+- Focus on products with higher sales performance.
+- Improve marketing strategies during low-sales months.
+- Analyze customer purchasing behavior to improve customer retention.
+- Monitor payment methods to provide a better customer experience.
+- Use monthly sales trends for better business planning.
+
+  ## Conclusion
+
+This E-commerce Sales Analysis project provides valuable insights into sales performance, customer behavior, product trends, and payment methods.
+
+Using Microsoft Power BI, the dashboard transforms raw data into meaningful visual insights that can support better business decisions.
+
+This project helped improve my skills in data analysis, dashboard development, DAX, and data visualization.
 
 Project Objective
 
 The objective of this project is to transform raw E-Commerce data into meaningful business insights through interactive dashboards and data visualization.
+
+## Dashboard Preview
+
+![E-commerce Dashboard](Screenshot (36).png)
+
+## Key Insights
+
+![E-commerce Insights](Screenshot (37).png)
+
+## Recommendations
+
+![E-commerce Recommendations](Screenshot (38).png)
+
+## Conclusion
+
+![E-commerce Conclusion](Screenshot (39).png)
 
 Project Files
 
