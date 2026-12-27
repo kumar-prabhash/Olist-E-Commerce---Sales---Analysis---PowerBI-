@@ -53,21 +53,21 @@ Project Objective
 
 The objective of this project is to transform raw E-Commerce data into meaningful business insights through interactive dashboards and data visualization.
 
-## Dashboard Preview
+ ## Dashboard Preview
 
-![E-commerce Dashboard](Screenshot (36).png)
+![E-commerce Dashboard](Screenshot%20%2836%29.png)
 
 ## Key Insights
 
-![E-commerce Insights](Screenshot (37).png)
+![E-commerce Insights](Screenshot%20%2837%29.png)
 
 ## Recommendations
 
-![E-commerce Recommendations](Screenshot (38).png)
+![E-commerce Recommendations](Screenshot%20%2838%29.png)
 
 ## Conclusion
 
-![E-commerce Conclusion](Screenshot (39).png)
+![E-commerce Conclusion](Screenshot%20%2839%29.png)
 
 Project Files
 
