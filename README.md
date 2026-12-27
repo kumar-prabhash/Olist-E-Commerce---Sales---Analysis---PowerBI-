@@ -55,19 +55,19 @@ The objective of this project is to transform raw E-Commerce data into meaningfu
 
  ## Dashboard Preview
 
-![E-commerce Dashboard](Screenshot%20%2836%29.png)
+![E-Commerce Dashboard](dashboard-preview.png)
 
 ## Key Insights
 
-![E-commerce Insights](Screenshot%20%2837%29.png)
+![Key Insights](key-insights.png)
 
 ## Recommendations
 
-![E-commerce Recommendations](Screenshot%20%2838%29.png)
+![Recommendations](recommendations.png)
 
 ## Conclusion
 
-![E-commerce Conclusion](Screenshot%20%2839%29.png)
+![Conclusion](conclusion.png)
 
 Project Files
 
