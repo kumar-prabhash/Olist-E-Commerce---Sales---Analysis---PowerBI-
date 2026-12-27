@@ -2,9 +2,9 @@
 Interactive E-Commerce Sales Analysis Dashboard developed using Microsoft Power BI, featuring sales performance, product analysis, customer insights, payment methods, and monthly sales trends.
 E-Commerce Sales Analysis Dashboard using Power BI
 
-Project Overview
+ ## Project Overview
 
-This project focuses on analyzing E-Commerce sales data using Microsoft Power BI. An interactive dashboard was developed to understand sales performance, customer behavior, product performance, and payment trends.
+This project analyzes e-commerce sales data using Power BI to understand sales performance, product trends, customer behavior, and business growth opportunities.
 
 ## Key Insights
 
